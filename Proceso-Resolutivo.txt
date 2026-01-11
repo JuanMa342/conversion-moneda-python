@@ -1,0 +1,13 @@
+El proceso estándar para la resolución de un problema empresarial via programación es el siguiente:
+
+1. Partimos con una Problemática de una empresarial.
+
+2. Luego hacemos el análisis del Problema.
+
+3. Luego hacemos el "Algoritmo".
+
+4. Luego hacemos el "Pseudocódigo".
+
+5. Luego hacemos el "Diagrama de Flujo"
+
+6. Por último, hacemos el código en Python que solucionará el Problema para esta empresa.
